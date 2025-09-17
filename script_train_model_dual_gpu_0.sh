@@ -1,0 +1,9 @@
+python BrainFed_train_adapted_forloop.py --seed 999 --gpuid 0 --batch_size_base 16 --lr 1e-4
+python BrainFed_train_adapted_forloop.py --seed 888 --gpuid 0 --batch_size_base 16 --lr 1e-4
+python BrainFed_train_adapted_forloop.py --seed 777 --gpuid 0 --batch_size_base 16 --lr 1e-4
+python BrainFed_train_adapted_forloop.py --seed 666 --gpuid 0 --batch_size_base 16 --lr 1e-4
+python BrainFed_train_adapted_forloop.py --seed 555 --gpuid 0 --batch_size_base 16 --lr 1e-4
+python BrainFed_train_adapted_forloop.py --seed 444 --gpuid 0 --batch_size_base 16 --lr 1e-4
+python BrainFed_train_adapted_forloop.py --seed 333 --gpuid 0 --batch_size_base 16 --lr 1e-4
+python BrainFed_train_adapted_forloop.py --seed 222 --gpuid 0 --batch_size_base 16 --lr 1e-4
+python BrainFed_train_adapted_forloop.py --seed 111 --gpuid 0 --batch_size_base 16 --lr 1e-4
